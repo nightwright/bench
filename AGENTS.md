@@ -32,7 +32,7 @@ The plugin also ships non-persona procedural skills:
 
 | Skill | What it does |
 |---|---|
-| new-project | Project inception checklist — spins up a new project (repo, Cloudflare infra, plumbing, day-1 web presence) or audits an existing one against the same verifiable list. Its handoffs route into the bench (seo-guy, webmaster, hal, joe) |
+| baseline | Project inception checklist — spins up a new project (repo, Cloudflare infra, plumbing, day-1 web presence) or audits an existing one against the same verifiable list. Its handoffs route into the bench (seo-guy, webmaster, hal, joe). Not to be confused with joe's app-baseline-checklist: that one gates app completeness, this one gates project infrastructure |
 
 ## Plugin update workaround (until CLI auth is fixed)
 

@@ -1,6 +1,6 @@
 ---
-name: new-project
-description: NightWright project inception checklist — spins up a new project from zero (repo, Cloudflare infra, plumbing, day-1 web presence) or audits an existing project against the same list. Every item is verifiable; output is a pass/fail table with evidence. Trigger phrases include "new project", "spin up a project", "project audit", "inception checklist", "run the checklist".
+name: baseline
+description: NightWright project baseline — spins up a new project from zero (repo, Cloudflare infra, plumbing, day-1 web presence) or audits an existing project against the same verifiable list. Distinct from joe's app-baseline-checklist, which gates app completeness; this one gates project infrastructure. Every item is verifiable; output is a pass/fail table with evidence. Trigger phrases include "new project", "spin up a project", "project audit", "inception checklist", "run the checklist".
 triggers:
   - user
   - model
@@ -14,7 +14,7 @@ allowed-tools:
   - web_search
 ---
 
-# New Project — inception checklist
+# Baseline — project inception checklist
 
 One checklist, two modes:
 
