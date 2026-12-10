@@ -26,6 +26,14 @@ personas. Invoke them as `/bench:<name>` (e.g. `/bench:jerry`, `/bench:scott`).
 Projects may add their own personas (domain reviewers, user personas) under
 `.devin/skills/` — those are project-specific and are not part of the bench.
 
+## Utility skills (not personas)
+
+The plugin also ships non-persona procedural skills:
+
+| Skill | What it does |
+|---|---|
+| new-project | Project inception checklist — spins up a new project (repo, Cloudflare infra, plumbing, day-1 web presence) or audits an existing one against the same verifiable list. Its handoffs route into the bench (seo-guy, webmaster, hal, joe) |
+
 ## Plugin update workaround (until CLI auth is fixed)
 
 `devin plugins update bench` currently fails on this machine —
