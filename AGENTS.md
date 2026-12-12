@@ -52,6 +52,24 @@ whatever's current there). Same result as the update command, takes
 seconds. If `devin plugins update bench` starts working again, drop
 this workaround and re-sync by the clean path.
 
+## GitHub Actions hygiene (all repos)
+
+Actions minutes are a metered resource (org hits its cap: Dec 2026).
+Every workflow in every repo follows these rules:
+
+- **Skip docs-only pushes** — `paths-ignore` for `muse/`, `docs/`,
+  `**.md` on push triggers. PR triggers stay full (review gates).
+- **`concurrency` with `cancel-in-progress: true`** on every workflow —
+  superseded runs must die, not finish.
+- **No redundant scheduled suites** — if per-push CI already runs the
+  full suite, a nightly cron of the same suite is waste. Schedule jobs
+  only for what push-CI doesn't cover, or gate them on code freshness.
+- **Cloudflare Pages/Workers Builds are free of Actions minutes** —
+  prefer git-connected deploys over CI-driven `wrangler deploy`.
+- Trigger-only workflow commits use `[skip ci]` in the message — the
+  fix must not burn the minutes it saves.
+- Full suites still run on demand: keep `workflow_dispatch` everywhere.
+
 ## Entry convention
 
 The user works through **council**. Default flow: every task goes to

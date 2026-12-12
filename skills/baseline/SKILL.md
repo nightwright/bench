@@ -72,6 +72,7 @@ is updated as items land.
 |---|---|---|---|
 | B1 | DNS on Cloudflare | MACHINE | `nslookup -type=NS <domain>` → `*.ns.cloudflare.com` |
 | B2 | Cloudflare Pages project, **git-connected** — never `wrangler pages deploy` / direct-upload | ATTEST (MACHINE if wrangler authenticated) | Git-connected means main = production, branches = previews, deploys happen on push |
+| B2b | If GitHub Actions exist: `paths-ignore` for docs-only changes, `concurrency` + `cancel-in-progress`, no redundant scheduled suites (see bench contract — Actions hygiene) | MACHINE | Read `.github/workflows/*.yml` — missing any of the three burns metered minutes |
 | B3 | Custom domain attached — subdomain pattern `<project>.nightwright.dev` unless a client-owned domain exists | MACHINE | `curl -sI https://<domain>` returns a response; DNS CNAME present |
 | B4 | **One canonical host picked** — apex or www, not both | JUDGE | Decision recorded in AGENTS.md |
 | B5 | **All four variants resolve in one hop** — this is the most common new-build failure | MACHINE | `curl -sI` on `http://apex`, `https://apex`, `http://www`, `https://www`. Pass: each non-canonical variant is a single 301 straight to the canonical URL, then a 200. Chains of 2+ redirects fail. The classic chain: `http://www` → `https://www` → `https://apex` — fix with a Cloudflare redirect rule |
