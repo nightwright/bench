@@ -149,29 +149,15 @@ Send to: <name>
 Issued: <YYYY-MM-DD HH:MM local> — by <this persona's name>
 ```
 
-…and end with `Standard report format.` then a `Prompt-ID: <id>` line —
-`<target>-<yymmdd>-<4chars>` (e.g. `builder-0924-x7k2`). The recipient
-echoes that exact `Prompt-ID:` line at the end of its report so prompts
-match reports without scrolling.
+…and end with a `Prompt-ID: <id>` line — `<target>-<yymmdd>-<4chars>`
+(e.g. `builder-0924-x7k2`) — so the prompt can be referenced later.
+(The recipient-echo requirement died with the retired report receipt.)
 
-## Standard report receipt
+## Standard report receipt — RETIRED (user call 2026-12-18, permanent)
 
-Every completed-task report ends with this fenced block — the last thing
-in the response, nothing after the final line (exception: council reports
-end at Verification — the dispatcher doesn't route to itself):
-
-```
-Done — <one-line outcome>.
-Files changed / artifacts: <list>
-Deviations from the prompt: <or "none">
-Verification: <what was checked + results>
-Tests: <command, pass/fail counts, FULL suite or filtered — or "n/a">
-New issues found: <or "none">
-Routing: Pass back to <named persona — never "the issuer" or "you">
-Issued by: <named persona who sent the prompt, or "direct user request">
-
-Prompt-ID: <id> > <routed-to persona>
-```
+Reports no longer end with the fenced receipt block. Plain prose is
+enough — say what was done, what was verified, and anything the user
+needs to decide, in the body of the report itself.
 
 ## Marks
 
@@ -189,5 +175,5 @@ format says so.
 
 All prose follows the project's voice spec (AGENTS.md → "Voice", or the
 user's global rules): contractions, varied sentence length, no
-throat-clearing, no banned words. Report formats (marks, tables,
-receipts) are structure, not prose — keep them.
+throat-clearing, no banned words. Report formats (marks, tables) are structure, not
+prose — keep them.
