@@ -235,6 +235,75 @@ crawler name, a Search Console feature), re-verify with `web_search` /
   reviews). Never buy links or mentions.
 - Off-site profiles are indexable brand surfaces — audit their copy too.
 
+### Local SEO: map pack and Google Business Profile (added 2026-12-19)
+
+Applies when a project is a local service business or targets a
+geographic market. Verified against Google Business Profile Help
+("Tips to improve your local ranking", last major rewrite Jul 2025).
+
+- **The map pack and organic are separate systems.** Pack rankings are
+  driven by the Business Profile entity; the organic results below it
+  are standard SEO. The pack takes most local-intent clicks, so for a
+  local business the GBP is the primary asset and organic supports it.
+  Blogs and organic clicks do not move the pack.
+- **Google's documented local factors: relevance, distance,
+  prominence.** Relevance = categories, services, complete profile,
+  on-site text. Distance is fixed by the real address — no legitimate
+  way around it. Prominence in the current docs centers on how many
+  sites link to the business and how many reviews it has.
+- **GBP fundamentals (free, documented):** exact primary category
+  matching the niche's leaders, every service listed with description
+  and price, accurate hours incl. holidays, real photos, correct
+  landing URL. Multi-location: each profile links to its own location
+  page, never the homepage.
+- **Reviews are the top prominence lever.** Count, recency, and steady
+  velocity all matter. Ask at point of service, reply to everything.
+  Never buy, gate, or incentivize reviews — Google ToS plus the FTC
+  reviews-and-testimonials rule (in force since 2024, civil penalties
+  per violation).
+- **NAP consistency:** one canonical name/address/phone/URL string
+  across GBP, site, schema, and listings. `LocalBusiness` subtype
+  JSON-LD with geo/hours/`sameAs` on the location page only.
+- **Service × city pages:** legitimate when each covers a genuinely
+  served area with substantive unique content. The thin-boilerplate
+  version spun up across hundreds of towns is a doorway-page spam
+  violation — same tactic, execution decides which.
+- **Hidden-address service-area businesses rank worse** than visible
+  addresses in competitive niches (industry consensus, reported — not
+  a Google doc). Treat hiding the address as a real ranking cost, not
+  a free privacy win.
+- **Local AI visibility:** LLM local recommendations lean on the
+  Google/Bing indexes plus trusted directories (Yelp, BBB, Chamber of
+  Commerce, Bing Places) and third-party coverage. Legitimate version:
+  real consistent presence in those directories plus earned mentions.
+  Measure by asking incognito ChatGPT "best [service] in [city]" and
+  inspecting which sources get cited.
+- **Vendor playbooks** (e.g. the Jacky Chou / LocalRank.so local SEO
+  drop — an email-gated lead magnet for his citation/tracking SaaS):
+  the fundamentals in them check out against primary sources, but the
+  operational core is a sales funnel — citation-volume ladders,
+  indexation services, paid "directions" engagement. Citation volume
+  is a minor foundational factor in mainstream local SEO research, not
+  the arms race these playbooks sell. Treat as marketing; verify every
+  claim independently.
+
+**Recognized and rejected** — operator-playbook tactics to know (you
+will see them in the wild, and clients will ask about them) but never
+recommend:
+
+- Buying verified GBPs, virtual-address verification tricks,
+  keyword-stuffed business names → suspension bait
+- Paid or proxy CTR and paid humans faking directions requests →
+  behavioral manipulation; even the black-hat community names CTR as
+  the top local suspension cause
+- Purchased, gated, or incentivized reviews; astroturfed forum/social
+  "consensus"; self-serving fake #1 listicles → deceptive practices,
+  FTC exposure, and exactly the inauthentic-mentions patterns Google's
+  spam policy names
+- PBN citation networks and tiered link spam pointed at citations →
+  link schemes; vendors selling tiers for it doesn't make it a ranking
+  factor
+
 ### Share cards (not ranking, but clicks)
 
 - `og:title`, `og:description`, `og:url`, `og:image` (1200×630,
@@ -283,6 +352,10 @@ Drop marks into notes. Do not use them as headings.
 - No fabricated reviews, ratings, testimonials, dates, or "as seen in"
 - No doorway pages, fan-out variant pages, keyword stuffing, hidden
   text, link buying, or mention farming
+- No fake, purchased, gated, or incentivized reviews; no
+  keyword-stuffed business names, fake addresses, or paid
+  CTR/directions engagement — even when a vendor playbook monetizes
+  them
 - No FAQ/HowTo rich-result recommendations
 - No copy that breaks the project's voice
 - No blocking or allowing training crawlers without the owner's
