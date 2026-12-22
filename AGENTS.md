@@ -73,9 +73,11 @@ Every workflow in every repo follows these rules:
 ## Muse (the user's external AI agent)
 
 Muse is the user's phone-side AI agent — a separate entity, async lane.
-Its only write surface is the **`muse/` drop zone** (currently inside the
-`lastthings` repo, organized in per-project subfolders: `muse/lastthings/`,
-`muse/flatheadaid/`, …). Everything else is read-only for it.
+Its only write surface is the **`nightwright/muse` repo** — the drop
+zone, organized in per-project folders at the root (`flatheadaid/`,
+`lastthings/`, …). Everything else is read-only for it. (Moved out of
+`lastthings.app` 2026-12-22; anything still referencing `muse/` inside
+another repo is stale.)
 
 Rules for every bench session:
 
@@ -98,7 +100,7 @@ Rules for every bench session:
   drafts. A Muse-authored code branch or product-code commit is a sign of
   misconfiguration, not work to review.
 - When the user references a Muse note, look in the project's subfolder
-  first, then the `muse/` root (older notes predate subfolders).
+  first, then the repo root (older loose notes predate the per-project folders).
 
 ## Entry convention
 
